@@ -1,1 +1,3 @@
-# intro-ciencias-informaticas
+# El rol del ingeniero informático en la digitalización de Cuba
+
+El ingeniero informático en Cuba no es solo un programador, sino un "arquitecto de soluciones con restricciones". Ante las limitaciones de conectividad y recursos, su valor radica en diseñar sistemas que funcionen en entornos de baja conectividad (como aplicaciones offline o arquitecturas edge) y en garantizar la soberanía tecnológica, evitando la dependencia excesiva de plataformas externas. La digitalización no es copiar modelos foráneos, sino resolver problemas locales con herramientas adecuadas.
